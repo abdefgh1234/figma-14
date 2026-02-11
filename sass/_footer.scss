@@ -1,0 +1,78 @@
+footer{
+     background: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 130px 100px;
+    align-items: center;
+margin-top: -20px;
+    h1{
+        color: white;
+font-weight: 400;
+font-size: 40px;
+line-height: 150%;
+letter-spacing: 0px;
+text-align: left;
+
+    }
+    span{
+    color:  #FFD67E;
+
+
+}
+p{
+    font-size: 12px;
+    color: #D4D4D4;
+}
+h6{
+    color: #FFD67E;
+font-weight: 400;
+font-size: 23px;
+line-height: 150%;
+letter-spacing: 0px;
+
+}
+h4{
+font-weight: 400;
+font-size: 23px;
+
+line-height: 150%;
+letter-spacing: 0%;
+text-align: right;
+color: #FFD67E;
+}
+.input{
+    display: flex;
+    align-items: center;
+    
+    input{
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0px;
+text-align: center;
+padding: 17px ;
+border-radius: 100px;
+border: none;
+color: #D4D4D4;
+width: 200px;
+background-color: #262626;
+    }
+    button{
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0px;
+text-transform: capitalize;
+color: #000000;
+background-color: #FFD67E;
+border: none;
+padding: 16px 30px;
+border-radius: 91.33px;
+    }
+}
+    .foot{
+        display: flex;
+        gap: 90px;
+    }
+}
